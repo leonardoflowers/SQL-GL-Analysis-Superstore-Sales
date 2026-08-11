@@ -71,6 +71,5 @@ Filtering logic (WHERE)
 
 
 ## Files
-superstore_queries.sql — all 15 queries, organized by business question
-SQL_GL_Analysis_Business_Questions.pdf — full write-up with query screenshots and findings
+SQL_GL_Analysis_Business_Questions.md.docx.pdf — full write-up with query screenshots and findings, organized by business question
 SQL_GL_Analysis_Business_Memo.md — one-page executive summary memo
