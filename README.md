@@ -1,6 +1,6 @@
 # SQL-GL-Analysis-Superstore-Sales
 
-Overview
+## Overview
 
 This project shows the type of SQL work a Transaction Advisory Services (TAS) analyst might do when starting a financial review. The goal is to understand a new dataset, identify important business trends, and find potential problems or unusual results. Using the Superstore Sales dataset as an example of company sales data, I created 15 SQL queries to answer 8 business questions. These questions looked at sales growth, customer risk, profit margins, and how well the business is operating.
 
