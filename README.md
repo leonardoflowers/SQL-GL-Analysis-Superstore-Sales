@@ -72,6 +72,7 @@ Filtering logic (WHERE)
 
 ## Files
 SQL_GL_Analysis_Business_Questions.md.docx.pdf — full write-up with query screenshots and findings
+
 SQL_GL_Analysis_Business_Memo.md — one-page executive summary memo
 
 Sample - Superstore.CSV
