@@ -61,13 +61,13 @@ Discounts, rather than the products, customers, or shipping operations, appear t
 ## Skills Demonstrated
 
 
-Aggregation & date functions (SUM, YEAR, QUARTER, DATEDIFF)
-GROUP BY across multiple dimensions
-Window functions (OVER())
-Subqueries and CTEs (WITH)
-Calculated fields and HAVING
-CASE statements for custom bucketing
-Filtering logic (WHERE)
+- Aggregation & date functions (SUM, YEAR, QUARTER, DATEDIFF)
+- GROUP BY across multiple dimensions
+- Window functions (OVER())
+- Subqueries and CTEs (WITH)
+- Calculated fields and HAVING
+- CASE statements 
+- Filtering logic (WHERE)
 
 
 ## Files
